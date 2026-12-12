@@ -1,0 +1,24 @@
+import java.util.Scanner;
+public class SukaSukaMakan{
+  public static void main(String args[]) {
+    Scanner input = new Scanner(System.in);
+    double totalAll = 0;
+    
+    for (int i = 1; i <= 10; i++) {
+        System.out.print("Enter hours worked: ");
+        double hours = input.nextDouble();
+        
+        double salary = hours * 10.70;
+        System.out.println("Total salary: RM" + salary);
+        
+        if (salary > 50) {
+            salary = salary + 15;
+        }
+        System.out.println("Net salary: RM" + salary);
+        
+        totalAll = totalAll + salary;
+    }
+    System.out.println("Total SukaSukaMakan pays: RM" + totalAll);
+        }
+    }
+  
